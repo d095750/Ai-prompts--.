@@ -1,4 +1,5 @@
 prompt-assingment.
+
 *1. Smart Agriculture*
 > Explain "Smart Agriculture" to my classmate in exactly 6 lines. Use simple English, short sentences and one real-life example.
 
